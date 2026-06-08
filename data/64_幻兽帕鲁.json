@@ -1,0 +1,2473 @@
+{
+  "gameId": "64",
+  "gameName": "幻兽帕鲁",
+  "gameNameEn": "Palworld",
+  "gameImageUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206091932371310.png",
+  "url": "https://www.mltzao.com/diy/host/diy856102?gameId=64",
+  "scrapeTime": "2026-06-08T02:25:56.192Z",
+  "configs": [
+    {
+      "rank": 1,
+      "computerNo": "diy856102",
+      "computerNoUrl": "https://www.mltzao.com/diy/host/diy856102?gameId=64",
+      "computerAlias": "intel 12400F+5060",
+      "price": 6902,
+      "recommendFps": "1080P",
+      "cpuBrand": "Intel",
+      "mainTitle": "intel-3",
+      "secondTitle": "",
+      "actualSellingPrice": 6902,
+      "channelActualSellingPrice": 6732,
+      "originalPrice": 0,
+      "upDownPrice": 0,
+      "ludashiScore": 1279331,
+      "cpuScore": 500387,
+      "gpuScore": 502596,
+      "diskScore": 141031,
+      "memoryScore": 135317,
+      "gpuPower": 19.2,
+      "cpuMark1": 665,
+      "cpuMark2": 4782,
+      "gpuMark1": 14098,
+      "gpuMark2": 6350,
+      "diskMark": 5651,
+      "framerates": {
+        "画质模式": [
+          {
+            "mode": "画质模式",
+            "resolution": "1080P",
+            "avg": 83,
+            "max": 106,
+            "min": 68,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20240206/20240206092802602535.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          }
+        ],
+        "性能模式": []
+      },
+      "otherGamesFps": {
+        "1080P": [
+          {
+            "game": "无畏契约",
+            "fps": 234
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 120
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 331
+          },
+          {
+            "game": "永劫无间",
+            "fps": 119
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 224
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 213
+          },
+          {
+            "game": "DOTA2",
+            "fps": 196
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 164
+          },
+          {
+            "game": "GTA5",
+            "fps": 156
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 170
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 294
+          },
+          {
+            "game": "坦克世界",
+            "fps": 238
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 131
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 93
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 80
+          },
+          {
+            "game": "无主之地3",
+            "fps": 127
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 85
+          },
+          {
+            "game": "博德之门3",
+            "fps": 98
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 100
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 84
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 73
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 134
+          },
+          {
+            "game": "绝区零",
+            "fps": 126
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 75
+          }
+        ],
+        "2K": [
+          {
+            "game": "无畏契约",
+            "fps": 213
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 85
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 279
+          },
+          {
+            "game": "永劫无间",
+            "fps": 83
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 148
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 198
+          },
+          {
+            "game": "DOTA2",
+            "fps": 156
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 114
+          },
+          {
+            "game": "GTA5",
+            "fps": 136
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 144
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 309
+          },
+          {
+            "game": "坦克世界",
+            "fps": 217
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 118
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 60
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 68
+          },
+          {
+            "game": "无主之地3",
+            "fps": 85
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 74
+          },
+          {
+            "game": "博德之门3",
+            "fps": 77
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 65
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 62
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 56
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 108
+          },
+          {
+            "game": "绝区零",
+            "fps": 93
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 66
+          }
+        ],
+        "4K": [
+          {
+            "game": "无畏契约",
+            "fps": 156
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 76
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 236
+          },
+          {
+            "game": "永劫无间",
+            "fps": 57
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 77
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 191
+          },
+          {
+            "game": "DOTA2",
+            "fps": 106
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 62
+          },
+          {
+            "game": "GTA5",
+            "fps": 65
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 64
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 306
+          },
+          {
+            "game": "坦克世界",
+            "fps": 132
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 68
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 32
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 51
+          },
+          {
+            "game": "无主之地3",
+            "fps": 65
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 52
+          },
+          {
+            "game": "博德之门3",
+            "fps": 40
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 47
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 38
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 36
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 64
+          },
+          {
+            "game": "绝区零",
+            "fps": 71
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 44
+          }
+        ]
+      },
+      "recommendFps2": "1080P",
+      "components": {
+        "机箱": {
+          "name": "MLOONG G003 Pro WH 白色",
+          "brand": "MLOONG",
+          "price": 209,
+          "summary": "M-ATX机箱，小体积大容量"
+        },
+        "CPU": {
+          "name": "Intel Core i5-12400F",
+          "brand": "Intel",
+          "price": 1099,
+          "summary": "intel第12代酷睿处理器，6核/12线程，基本频率2.5GHz，最高睿频4.4GHz"
+        },
+        "显卡": {
+          "name": "技嘉 RTX 5060 WINDFORCE OC 8G",
+          "brand": "NVIDIA",
+          "price": 3099,
+          "summary": "技嘉RTX5060 风魔"
+        },
+        "主板": {
+          "name": "华硕 PRIME B760M-F D4",
+          "brand": "华硕",
+          "price": 749,
+          "summary": "M-ATX主板，PCIe 4.0 M.2*2，多方位的散热设计，双向AI降噪"
+        },
+        "内存": {
+          "name": "GEIL金邦 DDR4 16G 3200 内存条",
+          "brand": "GEIL金邦",
+          "price": 699,
+          "summary": "C18 3200，终身保固，以换代修"
+        },
+        "硬盘": {
+          "name": "Crucial英睿达 美光E100 480GB",
+          "brand": "英睿达（Crucial）",
+          "price": 729,
+          "summary": "顺序读取 4700MB/s，顺序写入 2500MB/s"
+        },
+        "CPU散热": {
+          "name": "Tt 钢影 400S",
+          "brand": "Tt（Thermaltake）",
+          "price": 69,
+          "summary": "专为intel平台设计，仅支持intel，炫彩风扇，四热管直触，160W散热设计"
+        },
+        "电源": {
+          "name": "九州风神 PF600（免费升级PF650）",
+          "brand": "九州风神",
+          "price": 249,
+          "summary": "额定600W，80 PLUS入门级电源，主动式PFC，多重电路保护"
+        },
+        "直播装机预约": {
+          "name": "普通装机-不直播",
+          "price": 0,
+          "summary": "价值199元装机服务（限时1元），从拆包装到安装测试全程透明可见"
+        }
+      },
+      "ok": true
+    },
+    {
+      "rank": 2,
+      "computerNo": "diy851090",
+      "computerNoUrl": "https://www.mltzao.com/diy/host/diy851090?gameId=64",
+      "computerAlias": "intel 14400F+5060",
+      "price": 7152,
+      "recommendFps": "1080P",
+      "cpuBrand": "Intel",
+      "mainTitle": "intel-5",
+      "secondTitle": "",
+      "actualSellingPrice": 7152,
+      "channelActualSellingPrice": 6972,
+      "originalPrice": 0,
+      "upDownPrice": 0,
+      "ludashiScore": 1401077,
+      "cpuScore": 622133,
+      "gpuScore": 502596,
+      "diskScore": 141031,
+      "memoryScore": 135317,
+      "gpuPower": 19.2,
+      "cpuMark1": 649,
+      "cpuMark2": 6087,
+      "gpuMark1": 14098,
+      "gpuMark2": 6350,
+      "diskMark": 5651,
+      "framerates": {
+        "画质模式": [
+          {
+            "mode": "画质模式",
+            "resolution": "1080P",
+            "avg": 91,
+            "max": 111,
+            "min": 73,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20250606/20250606135445472930.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          }
+        ],
+        "性能模式": []
+      },
+      "otherGamesFps": {
+        "1080P": [
+          {
+            "game": "无畏契约",
+            "fps": 242
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 111
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 362
+          },
+          {
+            "game": "永劫无间",
+            "fps": 130
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 260
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 274
+          },
+          {
+            "game": "DOTA2",
+            "fps": 193
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 177
+          },
+          {
+            "game": "GTA5",
+            "fps": 171
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 224
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 306
+          },
+          {
+            "game": "坦克世界",
+            "fps": 284
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 154
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 99
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 81
+          },
+          {
+            "game": "无主之地3",
+            "fps": 133
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 95
+          },
+          {
+            "game": "博德之门3",
+            "fps": 115
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 111
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 80
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 91
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 147
+          },
+          {
+            "game": "绝区零",
+            "fps": 127
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 79
+          }
+        ],
+        "2K": [
+          {
+            "game": "无畏契约",
+            "fps": 217
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 91
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 289
+          },
+          {
+            "game": "永劫无间",
+            "fps": 86
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 161
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 255
+          },
+          {
+            "game": "DOTA2",
+            "fps": 160
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 129
+          },
+          {
+            "game": "GTA5",
+            "fps": 139
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 159
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 308
+          },
+          {
+            "game": "坦克世界",
+            "fps": 226
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 137
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 65
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 65
+          },
+          {
+            "game": "无主之地3",
+            "fps": 87
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 76
+          },
+          {
+            "game": "博德之门3",
+            "fps": 89
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 75
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 65
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 75
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 114
+          },
+          {
+            "game": "绝区零",
+            "fps": 110
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 66
+          }
+        ],
+        "4K": [
+          {
+            "game": "无畏契约",
+            "fps": 169
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 79
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 259
+          },
+          {
+            "game": "永劫无间",
+            "fps": 60
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 77
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 230
+          },
+          {
+            "game": "DOTA2",
+            "fps": 104
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 64
+          },
+          {
+            "game": "GTA5",
+            "fps": 66
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 72
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 303
+          },
+          {
+            "game": "坦克世界",
+            "fps": 150
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 79
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 33
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 52
+          },
+          {
+            "game": "无主之地3",
+            "fps": 74
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 59
+          },
+          {
+            "game": "博德之门3",
+            "fps": 46
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 52
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 38
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 38
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 66
+          },
+          {
+            "game": "绝区零",
+            "fps": 74
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 44
+          }
+        ]
+      },
+      "recommendFps2": "1080P",
+      "components": {
+        "机箱": {
+          "name": "MLOONG G005 黑色",
+          "brand": "MLOONG",
+          "price": 249,
+          "summary": "M-ATX机箱，MLOONG 270°无立柱背插海景房"
+        },
+        "CPU": {
+          "name": "Intel Core i5-14400F",
+          "brand": "Intel",
+          "price": 1299,
+          "summary": "intel第14代酷睿处理器，10核/16线程，基本频率2.5GHz，最高睿频4.7GHz（三年质保，放心购买！）"
+        },
+        "显卡": {
+          "name": "技嘉 RTX 5060 WINDFORCE OC 8G",
+          "brand": "NVIDIA",
+          "price": 3099,
+          "summary": "技嘉RTX5060 风魔"
+        },
+        "主板": {
+          "name": "华硕 PRIME B760M-F D4",
+          "brand": "华硕",
+          "price": 749,
+          "summary": "M-ATX主板，PCIe 4.0 M.2*2，多方位的散热设计，双向AI降噪"
+        },
+        "内存": {
+          "name": "GEIL金邦 DDR4 16G 3200 内存条",
+          "brand": "GEIL金邦",
+          "price": 699,
+          "summary": "C18 3200，终身保固，以换代修"
+        },
+        "硬盘": {
+          "name": "Crucial英睿达 美光E100 480GB",
+          "brand": "英睿达（Crucial）",
+          "price": 729,
+          "summary": "顺序读取 4700MB/s，顺序写入 2500MB/s"
+        },
+        "CPU散热": {
+          "name": "九州风神 玄冰400 ARGB",
+          "brand": "九州风神",
+          "price": 79,
+          "summary": "优化升级塔体，ARGB聚风环风扇，热管偏置不挡内存"
+        },
+        "电源": {
+          "name": "九州风神 PF600（免费升级PF650）",
+          "brand": "九州风神",
+          "price": 249,
+          "summary": "额定600W，80 PLUS入门级电源，主动式PFC，多重电路保护"
+        },
+        "直播装机预约": {
+          "name": "普通装机-不直播",
+          "price": 0,
+          "summary": "价值199元装机服务（限时1元），从拆包装到安装测试全程透明可见"
+        }
+      },
+      "ok": true
+    },
+    {
+      "rank": 3,
+      "computerNo": "diy588666",
+      "computerNoUrl": "https://www.mltzao.com/diy/host/diy588666?gameId=64",
+      "computerAlias": "intel 13400F+5060TI",
+      "price": 7452,
+      "recommendFps": "2K",
+      "cpuBrand": "Intel",
+      "mainTitle": "intel-6",
+      "secondTitle": "",
+      "actualSellingPrice": 7452,
+      "channelActualSellingPrice": 7412,
+      "originalPrice": 0,
+      "upDownPrice": 0,
+      "ludashiScore": 910598,
+      "cpuScore": 634250,
+      "gpuScore": 0,
+      "diskScore": 141031,
+      "memoryScore": 135317,
+      "gpuPower": 0,
+      "cpuMark1": 673,
+      "cpuMark2": 6047,
+      "gpuMark1": 0,
+      "gpuMark2": 0,
+      "diskMark": 5651,
+      "framerates": {
+        "画质模式": [
+          {
+            "mode": "画质模式",
+            "resolution": "1080P",
+            "avg": 114,
+            "max": 133,
+            "min": 87,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20240206/20240206092828141859.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          },
+          {
+            "mode": "画质模式",
+            "resolution": "2K",
+            "avg": 79,
+            "max": 95,
+            "min": 66,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20240206/20240206092832550507.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          }
+        ],
+        "性能模式": []
+      },
+      "otherGamesFps": {
+        "1080P": [
+          {
+            "game": "无畏契约",
+            "fps": 269
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 160
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 324
+          },
+          {
+            "game": "永劫无间",
+            "fps": 106
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 171
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 198
+          },
+          {
+            "game": "DOTA2",
+            "fps": 176
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 152
+          },
+          {
+            "game": "GTA5",
+            "fps": 156
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 196
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 267
+          },
+          {
+            "game": "坦克世界",
+            "fps": 323
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 162
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 98
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 109
+          },
+          {
+            "game": "无主之地3",
+            "fps": 148
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 135
+          },
+          {
+            "game": "博德之门3",
+            "fps": 126
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 135
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 97
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 68
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 160
+          },
+          {
+            "game": "绝区零",
+            "fps": 122
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 97
+          }
+        ],
+        "2K": [
+          {
+            "game": "无畏契约",
+            "fps": 219
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 110
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 261
+          },
+          {
+            "game": "永劫无间",
+            "fps": 97
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 139
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 182
+          },
+          {
+            "game": "DOTA2",
+            "fps": 165
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 122
+          },
+          {
+            "game": "GTA5",
+            "fps": 135
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 146
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 265
+          },
+          {
+            "game": "坦克世界",
+            "fps": 272
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 138
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 97
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 99
+          },
+          {
+            "game": "无主之地3",
+            "fps": 110
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 93
+          },
+          {
+            "game": "博德之门3",
+            "fps": 93
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 93
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 89
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 61
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 118
+          },
+          {
+            "game": "绝区零",
+            "fps": 103
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 82
+          }
+        ],
+        "4K": [
+          {
+            "game": "无畏契约",
+            "fps": 170
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 102
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 249
+          },
+          {
+            "game": "永劫无间",
+            "fps": 87
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 104
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 177
+          },
+          {
+            "game": "DOTA2",
+            "fps": 131
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 98
+          },
+          {
+            "game": "GTA5",
+            "fps": 128
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 63
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 271
+          },
+          {
+            "game": "坦克世界",
+            "fps": 162
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 78
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 50
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 74
+          },
+          {
+            "game": "无主之地3",
+            "fps": 80
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 59
+          },
+          {
+            "game": "博德之门3",
+            "fps": 55
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 55
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 39
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 50
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 76
+          },
+          {
+            "game": "绝区零",
+            "fps": 95
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 53
+          }
+        ]
+      },
+      "recommendFps2": "1080P",
+      "components": {
+        "机箱": {
+          "name": "MLOONG G005 黑色",
+          "brand": "MLOONG",
+          "price": 249,
+          "summary": "M-ATX机箱，MLOONG 270°无立柱背插海景房"
+        },
+        "CPU": {
+          "name": "Intel Core i5-13400F",
+          "brand": "Intel",
+          "price": 1249,
+          "summary": "intel第13代酷睿处理器，10核/16线程，基本频率2.5GHz，最高睿频4.6GHz（三年质保，放心购买！）"
+        },
+        "显卡": {
+          "name": "盈通 RTX5060Ti 8G 大地之神",
+          "brand": "NVIDIA",
+          "price": 3399,
+          "summary": "盈通RTX5060Ti 8GB 大地之神"
+        },
+        "主板": {
+          "name": "华硕 PRIME B760M-F D4",
+          "brand": "华硕",
+          "price": 749,
+          "summary": "M-ATX主板，PCIe 4.0 M.2*2，多方位的散热设计，双向AI降噪"
+        },
+        "内存": {
+          "name": "GEIL金邦 DDR4 16G 3200 内存条",
+          "brand": "GEIL金邦",
+          "price": 699,
+          "summary": "C18 3200，终身保固，以换代修"
+        },
+        "硬盘": {
+          "name": "Crucial英睿达 美光E100 480GB",
+          "brand": "英睿达（Crucial）",
+          "price": 729,
+          "summary": "顺序读取 4700MB/s，顺序写入 2500MB/s"
+        },
+        "CPU散热": {
+          "name": "九州风神 玄冰400 ARGB",
+          "brand": "九州风神",
+          "price": 79,
+          "summary": "优化升级塔体，ARGB聚风环风扇，热管偏置不挡内存"
+        },
+        "电源": {
+          "name": "全汉（FSP）VIC BD 650W 铜牌电源",
+          "brand": "全汉",
+          "price": 299,
+          "summary": "额定650W，铜牌认证，支持ATX3.1，105℃大电容，全压纹线"
+        },
+        "直播装机预约": {
+          "name": "普通装机-不直播",
+          "price": 0,
+          "summary": "价值199元装机服务（限时1元），从拆包装到安装测试全程透明可见"
+        }
+      },
+      "ok": true
+    },
+    {
+      "rank": 4,
+      "computerNo": "diy733965",
+      "computerNoUrl": "https://www.mltzao.com/diy/host/diy733965?gameId=64",
+      "computerAlias": "intel 230F+5060",
+      "price": 7602,
+      "recommendFps": "2K",
+      "cpuBrand": "Intel",
+      "mainTitle": "intel-7",
+      "secondTitle": "",
+      "actualSellingPrice": 7602,
+      "channelActualSellingPrice": 7522,
+      "originalPrice": 0,
+      "upDownPrice": 0,
+      "ludashiScore": 1616551,
+      "cpuScore": 702801,
+      "gpuScore": 502596,
+      "diskScore": 141031,
+      "memoryScore": 270123,
+      "gpuPower": 19.2,
+      "cpuMark1": 768,
+      "cpuMark2": 6765,
+      "gpuMark1": 14098,
+      "gpuMark2": 6350,
+      "diskMark": 5651,
+      "framerates": {
+        "画质模式": [
+          {
+            "mode": "画质模式",
+            "resolution": "1080P",
+            "avg": 106,
+            "max": 123,
+            "min": 89,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20240206/20240206093022327171.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          },
+          {
+            "mode": "画质模式",
+            "resolution": "2K",
+            "avg": 77,
+            "max": 100,
+            "min": 63,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20240206/20240206093003375205.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          }
+        ],
+        "性能模式": []
+      },
+      "otherGamesFps": {
+        "1080P": [
+          {
+            "game": "无畏契约",
+            "fps": 270
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 154
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 403
+          },
+          {
+            "game": "永劫无间",
+            "fps": 151
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 254
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 261
+          },
+          {
+            "game": "DOTA2",
+            "fps": 239
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 306
+          },
+          {
+            "game": "绝地求生",
+            "fps": 191
+          },
+          {
+            "game": "GTA5",
+            "fps": 204
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 209
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 377
+          },
+          {
+            "game": "坦克世界",
+            "fps": 316
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 141
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 117
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 104
+          },
+          {
+            "game": "无主之地3",
+            "fps": 164
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 111
+          },
+          {
+            "game": "博德之门3",
+            "fps": 118
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 126
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 95
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 171
+          },
+          {
+            "game": "绝区零",
+            "fps": 151
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 98
+          }
+        ],
+        "2K": [
+          {
+            "game": "无畏契约",
+            "fps": 250
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 119
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 341
+          },
+          {
+            "game": "永劫无间",
+            "fps": 107
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 182
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 235
+          },
+          {
+            "game": "DOTA2",
+            "fps": 195
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 312
+          },
+          {
+            "game": "绝地求生",
+            "fps": 145
+          },
+          {
+            "game": "GTA5",
+            "fps": 172
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 183
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 387
+          },
+          {
+            "game": "坦克世界",
+            "fps": 260
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 125
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 78
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 80
+          },
+          {
+            "game": "无主之地3",
+            "fps": 112
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 93
+          },
+          {
+            "game": "博德之门3",
+            "fps": 90
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 78
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 68
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 137
+          },
+          {
+            "game": "绝区零",
+            "fps": 114
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 84
+          }
+        ],
+        "4K": [
+          {
+            "game": "无畏契约",
+            "fps": 204
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 98
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 289
+          },
+          {
+            "game": "永劫无间",
+            "fps": 70
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 88
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 229
+          },
+          {
+            "game": "DOTA2",
+            "fps": 133
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 309
+          },
+          {
+            "game": "绝地求生",
+            "fps": 61
+          },
+          {
+            "game": "GTA5",
+            "fps": 86
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 81
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 368
+          },
+          {
+            "game": "坦克世界",
+            "fps": 180
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 73
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 40
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 61
+          },
+          {
+            "game": "无主之地3",
+            "fps": 78
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 66
+          },
+          {
+            "game": "博德之门3",
+            "fps": 49
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 53
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 46
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 79
+          },
+          {
+            "game": "绝区零",
+            "fps": 79
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 53
+          }
+        ]
+      },
+      "recommendFps2": "1080P",
+      "components": {
+        "机箱": {
+          "name": "MLOONG G005 黑色",
+          "brand": "MLOONG",
+          "price": 249,
+          "summary": "M-ATX机箱，MLOONG 270°无立柱背插海景房"
+        },
+        "CPU": {
+          "name": "Intel Core Ultra 5 230F",
+          "brand": "Intel",
+          "price": 999,
+          "summary": "intel第15代酷睿处理器，10核/10线程，基本频率2.7GHz，最高睿频5.0GHz"
+        },
+        "显卡": {
+          "name": "华硕 DUAL-RTX5060-O8G",
+          "brand": "NVIDIA",
+          "price": 3099,
+          "summary": "华硕RTX5060 雪豹"
+        },
+        "主板": {
+          "name": "技嘉 B860M K",
+          "brand": "技嘉",
+          "price": 699,
+          "summary": "M-ATX主板，7相供电设计，千兆超高速网络"
+        },
+        "内存": {
+          "name": "GEIL金邦 DDR5 16G 6000 黑色马甲条",
+          "brand": "GEIL金邦",
+          "price": 1499,
+          "summary": "精挑颗粒，时序CL40，终身保固，以换代修"
+        },
+        "硬盘": {
+          "name": "Crucial英睿达 美光E100 480GB",
+          "brand": "英睿达（Crucial）",
+          "price": 729,
+          "summary": "顺序读取 4700MB/s，顺序写入 2500MB/s"
+        },
+        "CPU散热": {
+          "name": "九州风神 玄冰400 ARGB",
+          "brand": "九州风神",
+          "price": 79,
+          "summary": "优化升级塔体，ARGB聚风环风扇，热管偏置不挡内存"
+        },
+        "电源": {
+          "name": "九州风神 PF600（免费升级PF650）",
+          "brand": "九州风神",
+          "price": 249,
+          "summary": "额定600W，80 PLUS入门级电源，主动式PFC，多重电路保护"
+        },
+        "直播装机预约": {
+          "name": "普通装机-不直播",
+          "price": 0,
+          "summary": "价值199元装机服务（限时1元），从拆包装到安装测试全程透明可见"
+        }
+      },
+      "ok": true
+    },
+    {
+      "rank": 5,
+      "computerNo": "diy376613",
+      "computerNoUrl": "https://www.mltzao.com/diy/host/diy376613?gameId=64",
+      "computerAlias": "intel 14600KF+5070",
+      "price": 13481,
+      "recommendFps": "2K",
+      "cpuBrand": "Intel",
+      "mainTitle": "intel-14",
+      "secondTitle": "",
+      "actualSellingPrice": 13481,
+      "channelActualSellingPrice": 13446,
+      "originalPrice": 0,
+      "upDownPrice": 0,
+      "ludashiScore": 2222508,
+      "cpuScore": 884817,
+      "gpuScore": 800689,
+      "diskScore": 266879,
+      "memoryScore": 270123,
+      "gpuPower": 38.3,
+      "cpuMark1": 786,
+      "cpuMark2": 9298,
+      "gpuMark1": 20987,
+      "gpuMark2": 10028,
+      "diskMark": 8901,
+      "framerates": {
+        "画质模式": [
+          {
+            "mode": "画质模式",
+            "resolution": "1080P",
+            "avg": 157,
+            "max": 187,
+            "min": 120,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20240206/20240206093125925533.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          },
+          {
+            "mode": "画质模式",
+            "resolution": "2K",
+            "avg": 115,
+            "max": 133,
+            "min": 93,
+            "videoUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/video/20240206/20240206093118335186.mp4",
+            "videoPicUrl": "https://mloongbld.obs.cn-north-4.myhuaweicloud.com/image/20240206/20240206092016407633.png"
+          }
+        ],
+        "性能模式": []
+      },
+      "otherGamesFps": {
+        "1080P": [
+          {
+            "game": "无畏契约",
+            "fps": 401
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 193
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 465
+          },
+          {
+            "game": "永劫无间",
+            "fps": 213
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 257
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 344
+          },
+          {
+            "game": "DOTA2",
+            "fps": 203
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 217
+          },
+          {
+            "game": "GTA5",
+            "fps": 179
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 291
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 295
+          },
+          {
+            "game": "坦克世界",
+            "fps": 470
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 232
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 139
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 140
+          },
+          {
+            "game": "无主之地3",
+            "fps": 196
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 169
+          },
+          {
+            "game": "博德之门3",
+            "fps": 172
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 167
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 116
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 99
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 196
+          },
+          {
+            "game": "绝区零",
+            "fps": 179
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 125
+          }
+        ],
+        "2K": [
+          {
+            "game": "无畏契约",
+            "fps": 321
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 160
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 419
+          },
+          {
+            "game": "永劫无间",
+            "fps": 198
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 214
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 325
+          },
+          {
+            "game": "DOTA2",
+            "fps": 196
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 181
+          },
+          {
+            "game": "GTA5",
+            "fps": 172
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 199
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 291
+          },
+          {
+            "game": "坦克世界",
+            "fps": 352
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 203
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 123
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 127
+          },
+          {
+            "game": "无主之地3",
+            "fps": 152
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 140
+          },
+          {
+            "game": "博德之门3",
+            "fps": 126
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 130
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 101
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 87
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 161
+          },
+          {
+            "game": "绝区零",
+            "fps": 173
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 106
+          }
+        ],
+        "4K": [
+          {
+            "game": "无畏契约",
+            "fps": 254
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 127
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 342
+          },
+          {
+            "game": "永劫无间",
+            "fps": 143
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 152
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 289
+          },
+          {
+            "game": "DOTA2",
+            "fps": 151
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 123
+          },
+          {
+            "game": "GTA5",
+            "fps": 138
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 137
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 287
+          },
+          {
+            "game": "坦克世界",
+            "fps": 210
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 119
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 65
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 96
+          },
+          {
+            "game": "无主之地3",
+            "fps": 88
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 96
+          },
+          {
+            "game": "博德之门3",
+            "fps": 57
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 72
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 48
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 85
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 104
+          },
+          {
+            "game": "绝区零",
+            "fps": 142
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 66
+          }
+        ]
+      },
+      "recommendFps2": "1080P",
+      "components": {
+        "机箱": {
+          "name": "MLOONG G007 黑色",
+          "brand": "MLOONG",
+          "price": 279,
+          "summary": "MLOONG 270°无立柱背插海景房，垂直风道，十风扇位，支持ATX主板"
+        },
+        "CPU": {
+          "name": "Intel Core i5-14600KF",
+          "brand": "Intel",
+          "price": 1749,
+          "summary": "intel第14代酷睿处理器，14核/20线程，基本频率3.5GHz，最高睿频5.3GHz（三年质保，放心购买！）"
+        },
+        "显卡": {
+          "name": "微星 RTX 5070 12G SHADOW 2X OC",
+          "brand": "NVIDIA",
+          "price": 5599,
+          "summary": "微星RTX5070 幻影师2X"
+        },
+        "主板": {
+          "name": "华硕 B760M-AYW PRO WIFI",
+          "brand": "华硕",
+          "price": 999,
+          "summary": "M-ATX主板，10供电模组，WiFi6+2.5G全能网络，DDR5 8000，AI/创作/游戏"
+        },
+        "内存": {
+          "name": "GEIL金邦 DDR5 16G 6000 黑色马甲条",
+          "brand": "GEIL金邦",
+          "price": 1499,
+          "summary": "精挑颗粒，时序CL40，终身保固，以换代修"
+        },
+        "硬盘": {
+          "name": "Crucial英睿达 P310 1TB",
+          "brand": "英睿达（Crucial）",
+          "price": 1099,
+          "summary": "顺序读取 7100MB/s，顺序写入 6000MB/s"
+        },
+        "CPU散热": {
+          "name": "九州风神 LE360 V2 冰果360 黑色",
+          "brand": "九州风神",
+          "price": 379,
+          "summary": "PWM智能调速水泵，动感果冻光效，解热功耗300W"
+        },
+        "电源": {
+          "name": "九州风神 PL750D 铜牌电源",
+          "brand": "九州风神",
+          "price": 379,
+          "summary": "额定750W，原生ATX3.0铜牌电源，双显卡供电，五年质保"
+        },
+        "直播装机预约": {
+          "name": "普通装机-不直播",
+          "price": 0,
+          "summary": "价值199元装机服务（限时1元），从拆包装到安装测试全程透明可见"
+        }
+      },
+      "ok": true
+    },
+    {
+      "rank": 6,
+      "computerNo": "diy626739",
+      "computerNoUrl": "https://www.mltzao.com/diy/host/diy626739?gameId=64",
+      "computerAlias": "intel 14600KF+5070TI",
+      "price": 16852,
+      "recommendFps": "4K",
+      "cpuBrand": "Intel",
+      "mainTitle": "intel-17",
+      "secondTitle": "",
+      "actualSellingPrice": 16852,
+      "channelActualSellingPrice": 16702,
+      "originalPrice": 0,
+      "upDownPrice": 0,
+      "ludashiScore": 2423601,
+      "cpuScore": 884817,
+      "gpuScore": 1001593,
+      "diskScore": 266879,
+      "memoryScore": 270312,
+      "gpuPower": 44,
+      "cpuMark1": 786,
+      "cpuMark2": 9298,
+      "gpuMark1": 24043,
+      "gpuMark2": 12168,
+      "diskMark": 8901,
+      "framerates": {
+        "画质模式": [
+          {
+            "mode": "画质模式",
+            "resolution": "1080P",
+            "avg": 179,
+            "max": 197,
+            "min": 125,
+            "videoUrl": null,
+            "videoPicUrl": null
+          },
+          {
+            "mode": "画质模式",
+            "resolution": "2K",
+            "avg": 151,
+            "max": 174,
+            "min": 104,
+            "videoUrl": null,
+            "videoPicUrl": null
+          },
+          {
+            "mode": "画质模式",
+            "resolution": "4K",
+            "avg": 93,
+            "max": 104,
+            "min": 62,
+            "videoUrl": null,
+            "videoPicUrl": null
+          }
+        ],
+        "性能模式": []
+      },
+      "otherGamesFps": {
+        "1080P": [
+          {
+            "game": "无畏契约",
+            "fps": 420
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 211
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 474
+          },
+          {
+            "game": "永劫无间",
+            "fps": 216
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 300
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 350
+          },
+          {
+            "game": "DOTA2",
+            "fps": 213
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 243
+          },
+          {
+            "game": "GTA5",
+            "fps": 195
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 292
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 294
+          },
+          {
+            "game": "坦克世界",
+            "fps": 498
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 244
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 152
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 139
+          },
+          {
+            "game": "无主之地3",
+            "fps": 220
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 162
+          },
+          {
+            "game": "博德之门3",
+            "fps": 188
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 223
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 164
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 105
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 223
+          },
+          {
+            "game": "绝区零",
+            "fps": 223
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 159
+          }
+        ],
+        "2K": [
+          {
+            "game": "无畏契约",
+            "fps": 330
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 181
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 429
+          },
+          {
+            "game": "永劫无间",
+            "fps": 206
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 245
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 331
+          },
+          {
+            "game": "DOTA2",
+            "fps": 215
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 206
+          },
+          {
+            "game": "GTA5",
+            "fps": 168
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 201
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 294
+          },
+          {
+            "game": "坦克世界",
+            "fps": 376
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 207
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 132
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 129
+          },
+          {
+            "game": "无主之地3",
+            "fps": 171
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 135
+          },
+          {
+            "game": "博德之门3",
+            "fps": 145
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 174
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 112
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 101
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 182
+          },
+          {
+            "game": "绝区零",
+            "fps": 209
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 134
+          }
+        ],
+        "4K": [
+          {
+            "game": "无畏契约",
+            "fps": 278
+          },
+          {
+            "game": "三角洲行动",
+            "fps": 143
+          },
+          {
+            "game": "LOL英雄联盟",
+            "fps": 356
+          },
+          {
+            "game": "永劫无间",
+            "fps": 139
+          },
+          {
+            "game": "反恐精英2",
+            "fps": 173
+          },
+          {
+            "game": "魔兽世界：地心之战",
+            "fps": 310
+          },
+          {
+            "game": "DOTA2",
+            "fps": 207
+          },
+          {
+            "game": "CF 穿越火线",
+            "fps": 240
+          },
+          {
+            "game": "绝地求生",
+            "fps": 137
+          },
+          {
+            "game": "GTA5",
+            "fps": 150
+          },
+          {
+            "game": "Apex英雄",
+            "fps": 172
+          },
+          {
+            "game": "DNF 地下城与勇士",
+            "fps": 294
+          },
+          {
+            "game": "坦克世界",
+            "fps": 232
+          },
+          {
+            "game": "逆战：未来",
+            "fps": 124
+          },
+          {
+            "game": "赛博朋克 2077",
+            "fps": 73
+          },
+          {
+            "game": "黑神话：悟空",
+            "fps": 108
+          },
+          {
+            "game": "无主之地3",
+            "fps": 99
+          },
+          {
+            "game": "荒野大镖客2",
+            "fps": 97
+          },
+          {
+            "game": "博德之门3",
+            "fps": 88
+          },
+          {
+            "game": "幻兽帕鲁",
+            "fps": 128
+          },
+          {
+            "game": "生化危机9：安魂曲",
+            "fps": 77
+          },
+          {
+            "game": "逃离塔科夫",
+            "fps": 91
+          },
+          {
+            "game": "极限竞速：地平线5",
+            "fps": 132
+          },
+          {
+            "game": "绝区零",
+            "fps": 174
+          },
+          {
+            "game": "方舟：生存进化",
+            "fps": 79
+          }
+        ]
+      },
+      "recommendFps2": "1080P",
+      "components": {
+        "机箱": {
+          "name": "MLOONG G007 黑色",
+          "brand": "MLOONG",
+          "price": 279,
+          "summary": "MLOONG 270°无立柱背插海景房，垂直风道，十风扇位，支持ATX主板"
+        },
+        "CPU": {
+          "name": "Intel Core i5-14600KF",
+          "brand": "Intel",
+          "price": 1749,
+          "summary": "intel第14代酷睿处理器，14核/20线程，基本频率3.5GHz，最高睿频5.3GHz（三年质保，放心购买！）"
+        },
+        "显卡": {
+          "name": "微星 RTX 5070 Ti 16G VENTUS 3X OC",
+          "brand": "NVIDIA",
+          "price": 8499,
+          "summary": "微星RTX5070Ti 万图师3X"
+        },
+        "主板": {
+          "name": "华硕 B760M-AYW PRO WIFI",
+          "brand": "华硕",
+          "price": 999,
+          "summary": "M-ATX主板，10供电模组，WiFi6+2.5G全能网络，DDR5 8000，AI/创作/游戏"
+        },
+        "内存": {
+          "name": "十铨 幻境 DDR5 32GB（16Gx2）7200 ARGB 黑色",
+          "brand": "十铨（Team）",
+          "price": 3299,
+          "summary": "ARGB大面积柔和通透光，特挑海力士+原厂直供，阳极铝合金+2mm散热马甲（Intel平台专用）"
+        },
+        "硬盘": {
+          "name": "Crucial英睿达 P310 1TB",
+          "brand": "英睿达（Crucial）",
+          "price": 1099,
+          "summary": "顺序读取 7100MB/s，顺序写入 6000MB/s"
+        },
+        "CPU散热": {
+          "name": "九州风神 LE360 V2 冰果360 黑色",
+          "brand": "九州风神",
+          "price": 379,
+          "summary": "PWM智能调速水泵，动感果冻光效，解热功耗300W"
+        },
+        "电源": {
+          "name": "九州风神 PQ750G 金牌全模电源",
+          "brand": "九州风神",
+          "price": 549,
+          "summary": "额定750W，PCIe5.1，日系主电容，压纹模组线，十年质保"
+        },
+        "直播装机预约": {
+          "name": "普通装机-不直播",
+          "price": 0,
+          "summary": "价值199元装机服务（限时1元），从拆包装到安装测试全程透明可见"
+        }
+      },
+      "ok": true
+    }
+  ]
+}

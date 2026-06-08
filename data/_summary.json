@@ -1,0 +1,228 @@
+{
+  "startedAt": "2026-06-08T02:18:55.327Z",
+  "finishedAt": "2026-06-08T02:28:46.855Z",
+  "stats": {
+    "ok": 818,
+    "fail": 0,
+    "totalReqs": 818,
+    "games": 43,
+    "configs": 387
+  },
+  "games": [
+    {
+      "gameId": "95",
+      "gameName": "极限竞速：地平线6",
+      "configCount": 9
+    },
+    {
+      "gameId": "51",
+      "gameName": "无畏契约",
+      "configCount": 21
+    },
+    {
+      "gameId": "75",
+      "gameName": "三角洲行动",
+      "configCount": 20
+    },
+    {
+      "gameId": "13",
+      "gameName": "LOL英雄联盟",
+      "configCount": 23
+    },
+    {
+      "gameId": "31",
+      "gameName": "永劫无间",
+      "configCount": 20
+    },
+    {
+      "gameId": "59",
+      "gameName": "反恐精英2",
+      "configCount": 24
+    },
+    {
+      "gameId": "73",
+      "gameName": "魔兽世界：地心之战",
+      "configCount": 8
+    },
+    {
+      "gameId": "7",
+      "gameName": "DOTA2",
+      "configCount": 5
+    },
+    {
+      "gameId": "41",
+      "gameName": "CF 穿越火线",
+      "configCount": 7
+    },
+    {
+      "gameId": "9",
+      "gameName": "绝地求生",
+      "configCount": 18
+    },
+    {
+      "gameId": "1",
+      "gameName": "GTA5",
+      "configCount": 5
+    },
+    {
+      "gameId": "22",
+      "gameName": "Apex英雄",
+      "configCount": 5
+    },
+    {
+      "gameId": "42",
+      "gameName": "DNF 地下城与勇士",
+      "configCount": 5
+    },
+    {
+      "gameId": "80",
+      "gameName": "燕云十六声",
+      "configCount": 6
+    },
+    {
+      "gameId": "50",
+      "gameName": "坦克世界",
+      "configCount": 5
+    },
+    {
+      "gameId": "92",
+      "gameName": "逆战：未来",
+      "configCount": 12
+    },
+    {
+      "gameId": "21",
+      "gameName": "赛博朋克 2077",
+      "configCount": 10
+    },
+    {
+      "gameId": "74",
+      "gameName": "黑神话：悟空",
+      "configCount": 14
+    },
+    {
+      "gameId": "85",
+      "gameName": "明末：渊虚之羽",
+      "configCount": 10
+    },
+    {
+      "gameId": "94",
+      "gameName": "仁王3",
+      "configCount": 8
+    },
+    {
+      "gameId": "11",
+      "gameName": "无主之地3",
+      "configCount": 8
+    },
+    {
+      "gameId": "87",
+      "gameName": "战地风云6",
+      "configCount": 8
+    },
+    {
+      "gameId": "77",
+      "gameName": "NBA2K25",
+      "configCount": 5
+    },
+    {
+      "gameId": "6",
+      "gameName": "荒野大镖客2",
+      "configCount": 8
+    },
+    {
+      "gameId": "63",
+      "gameName": "博德之门3",
+      "configCount": 6
+    },
+    {
+      "gameId": "90",
+      "gameName": "终极角逐",
+      "configCount": 8
+    },
+    {
+      "gameId": "39",
+      "gameName": "原神",
+      "configCount": 6
+    },
+    {
+      "gameId": "78",
+      "gameName": "使命召唤21：黑色行动6",
+      "configCount": 7
+    },
+    {
+      "gameId": "83",
+      "gameName": "暗区突围",
+      "configCount": 7
+    },
+    {
+      "gameId": "64",
+      "gameName": "幻兽帕鲁",
+      "configCount": 6
+    },
+    {
+      "gameId": "93",
+      "gameName": "生化危机9：安魂曲",
+      "configCount": 8
+    },
+    {
+      "gameId": "82",
+      "gameName": "怪物猎人：荒野",
+      "configCount": 7
+    },
+    {
+      "gameId": "89",
+      "gameName": "无主之地4",
+      "configCount": 8
+    },
+    {
+      "gameId": "91",
+      "gameName": "使命召唤：黑色行动7",
+      "configCount": 8
+    },
+    {
+      "gameId": "40",
+      "gameName": "逃离塔科夫",
+      "configCount": 4
+    },
+    {
+      "gameId": "35",
+      "gameName": "极限竞速：地平线5",
+      "configCount": 9
+    },
+    {
+      "gameId": "84",
+      "gameName": "解限机",
+      "configCount": 8
+    },
+    {
+      "gameId": "76",
+      "gameName": "战神：诸神黄昏",
+      "configCount": 6
+    },
+    {
+      "gameId": "49",
+      "gameName": "崩坏：星穹铁道",
+      "configCount": 4
+    },
+    {
+      "gameId": "72",
+      "gameName": "绝区零",
+      "configCount": 6
+    },
+    {
+      "gameId": "24",
+      "gameName": "方舟：生存进化",
+      "configCount": 5
+    },
+    {
+      "gameId": "38",
+      "gameName": "艾尔登法环：黄金树幽影",
+      "configCount": 4
+    },
+    {
+      "gameId": "67",
+      "gameName": "逆水寒",
+      "configCount": 6
+    }
+  ]
+}
