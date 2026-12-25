@@ -1,3 +1,5 @@
+> 🌐 **GitHub Pages：** <https://markjinli.github.io/mltzao-diy-scraper/>
+
 # mltzao DIY 主机配置筛选器
 
 筛选 [mltzao.com](https://mltzao.com) 提供的 DIY 主机配置，按 **CPU / 显卡 / 内存** 三维交叉过滤，查看各游戏的帧数表现。
